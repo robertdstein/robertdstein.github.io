@@ -42,7 +42,7 @@ ul.posts li {
     list-style: none;
 }
 
-post-container {
+.post-container {
     margin: 20px 20px 0 0;
     border: 5px solid #333;
     overflow: auto
