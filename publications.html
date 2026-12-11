@@ -8,10 +8,10 @@ title: Publications
 			You can find a complete list of my research contributions on
 			<a itemprop="sameAs" content="ORCID" href="https://orcid.org/0000-0003-2434-0387" target="orcid.widget">
 				<img src="https://orcid.org/sites/default/files/images/orcid_16x16.png"
-					 style="width:1em;margin-right:.5em;" alt="ORCID iD icon" target="_blank">
+					 style="width:1em;margin-right:.5em;" alt="ORCID iD icon">
 				ORCID
 			</a>
-			and <a href="https://scholar.google.com/citations?hl=en&user=9OAlaB8AAAAJ" target="_blank">
+			and <a href="https://scholar.google.com/citations?hl=en&amp;user=9OAlaB8AAAAJ" target="_blank">
 			Google Scholar</a>.
 			<br/>
 			Some highlighted publications to which I contributed substantially:
@@ -20,7 +20,7 @@ title: Publications
 	<ul class="posts">
 	  {% for post in site.categories.research %}
 	    <li><span>{{ post.date | date_to_string }}</span> » <a href="{{ post.url }}" title="{{ post.title }}">{{ post.title }}</a> <br />
-				{% if {{post.doi}} == null or {{post.doi}} == '' %}
+				{% if post.doi == null or post.doi == '' %}
 					<a data-badge-type="2" data-arxiv-id='{{post.arxiv}}' class="altmetric-embed" data-badge-popover="right"></a>
 				{% else %}
 					<a data-badge-type="2" data-doi='{{post.doi}}' class="altmetric-embed" data-badge-popover="right"></a><a class="__dimensions_badge_embed__" data-doi='{{post.doi}}' data-style="small_rectangle"></a><script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
